@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alif Khaerudin Portfolio</title>
+    <meta name="description" content="Portfolio of an Android Developer Bootcamp Graduate showcasing mobile applications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Alif Khaerudin Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="badge">Android Developer Dicoding Bootcamp Graduate</span>
+            <h1>Building Modern <span class="gradient-text">Mobile Experiences</span></h1>
+            <p>Passionate about creating intuitive and performant Android applications using Kotlin and Jetpack Compose.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <!-- Project 1: Smart City Kebumen -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/smart-city.jpg" alt="Smart City Kebumen App Mockup">
+                </div>
+                <div class="project-info">
+                    <div class="project-header">
+                        <span class="project-tag">Capstone Project</span>
+                        <h3>Smart City Kebumen</h3>
+                    </div>
+                    <p class="project-summary">A comprehensive Smart City application for Kebumen, featuring tourism, UMKM (SME), and culinary catalogs, along with emergency services and public news integration.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <h4>Role</h4>
+                            <p>Android Developer</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Key Contributions</h4>
+                            <p>Developed UI using Jetpack Compose, integrated REST APIs for tourism catalogs, and implemented local database caching for offline access.</p>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <span>Kotlin</span>
+                        <span>Jetpack Compose</span>
+                        <span>Material3</span>
+                        <span>Retrofit</span>
+                        <span>Room</span>
+                        <span>Coil</span>
+                        <span>Navigation Compose</span>
+                    </div>
+                    
+                    <a href="https://github.com/BarzDev/DB5-PS003_Android" target="_blank" class="btn btn-outline">View Repository</a>
+                </div>
+            </article>
+
+            <!-- Project 2: Dicoding Story -->
+            <article class="project-card reverse">
+                <div class="project-image">
+                    <img src="images/dicoding-story.png" alt="Dicoding Story App Mockup">
+                </div>
+                <div class="project-info">
+                    <div class="project-header">
+                        <span class="project-tag">Submission Project</span>
+                        <h3>Dicoding Story</h3>
+                    </div>
+                    <p class="project-summary">A social platform application allowing users to share stories with images, descriptions, and location data in a seamless feed.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <h4>Role</h4>
+                            <p>Android Developer</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Key Contributions</h4>
+                            <p>Implemented secure authentication, story feed with efficient pagination (Paging 3), and Google Maps integration for location-based stories.</p>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <span>Kotlin</span>
+                        <span>XML/ViewBinding</span>
+                        <span>Retrofit</span>
+                        <span>Google Maps API</span>
+                        <span>Paging 3</span>
+                        <span>Room</span>
+                    </div>
+                    
+                    <a href="https://github.com/alifkha7/dicoding_story" target="_blank" class="btn btn-outline">View Repository</a>
+                </div>
+            </article>
+
+            <!-- Project 3: Dicoding Event -->
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="images/dicoding-event.png" alt="Dicoding Event App Mockup">
+                </div>
+                <div class="project-info">
+                    <div class="project-header">
+                        <span class="project-tag">Submission Project</span>
+                        <h3>Dicoding Event</h3>
+                    </div>
+                    <p class="project-summary">An event discovery application that lists upcoming and past events, featuring search functionality and favorite event management.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <h4>Role</h4>
+                            <p>Android Developer</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Key Contributions</h4>
+                            <p>Built event listing and detail screens, implemented daily reminder notifications using WorkManager, and favorite event storage with Room.</p>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <span>Kotlin</span>
+                        <span>MVVM</span>
+                        <span>Retrofit</span>
+                        <span>WorkManager</span>
+                        <span>Room</span>
+                        <span>DataStore</span>
+                    </div>
+                    
+                    <a href="https://github.com/alifkha7/dicoding_event" target="_blank" class="btn btn-outline">View Repository</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>Kotlin</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Android UI</h3>
+                    <ul>
+                        <li>Jetpack Compose</li>
+                        <li>XML Layouts</li>
+                        <li>Material Design 3</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Libraries & Architecture</h3>
+                    <ul>
+                        <li>Retrofit & OkHttp</li>
+                        <li>Room Database</li>
+                        <li>Coroutines & Flow</li>
+                        <li>MVVM / Clean Arch</li>
+                        <li>Dagger Hilt</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Android Studio</li>
+                        <li>Git & GitHub</li>
+                        <li>Postman</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <h2>Let's Work Together</h2>
+            <p>Currently open for opportunities. Feel free to reach out!</p>
+            <div class="social-links">
+                <a href="mailto:alifkha7@gmail.com" class="social-btn">Email Me</a>
+                <a href="https://www.linkedin.com/in/alif-khaerudin/" class="social-btn">LinkedIn</a>
+                <a href="https://github.com/alifkha7" target="_blank" class="social-btn">GitHub</a>
+            </div>
+            <p class="copyright">&copy; 2025 Alifkha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
